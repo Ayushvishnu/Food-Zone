@@ -8,6 +8,7 @@ export default function About() {
     return () => clearTimeout(timer);
   }, []);
 
+  
   return (
     <section id="about" className="py-16 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center gap-12">
